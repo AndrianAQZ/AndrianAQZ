@@ -54,7 +54,6 @@ A work-in-progress, Windows-first desktop coding agent with workspace tools, Git
 - **12 Nov 2026** — Pushed 0 commits to [AndrianAQZ/odd-jobs-club](https://github.com/AndrianAQZ/odd-jobs-club) on `main`.
 - **11 Nov 2026** — Pushed 0 commits to [AndrianAQZ/odd-jobs-club](https://github.com/AndrianAQZ/odd-jobs-club) on `main`.
 - **11 Nov 2026** — Created branch `main` in [AndrianAQZ/odd-jobs-club](https://github.com/AndrianAQZ/odd-jobs-club).
-- **25 Oct 2026** — Pushed 0 commits to [Game-Club-SSC/TIDE](https://github.com/Game-Club-SSC/TIDE) on `main`.
 <!-- AUTO:ACTIVITY:END -->
 
 <details>
