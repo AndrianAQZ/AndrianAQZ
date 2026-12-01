@@ -70,5 +70,5 @@ The generated README is committed when its public content changes. A low-noise m
 ---
 
 <sub><!-- AUTO:STATUS:START -->
-Latest included public activity: 12 Nov 2026 UTC. Automation checked: Nov 2026 UTC. A low-noise monthly heartbeat keeps scheduled refreshes active.
+Latest included public activity: 12 Nov 2026 UTC. Automation checked: Dec 2026 UTC. A low-noise monthly heartbeat keeps scheduled refreshes active.
 <!-- AUTO:STATUS:END --></sub>
