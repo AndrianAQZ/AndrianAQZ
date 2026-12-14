@@ -51,7 +51,11 @@ A work-in-progress, Windows-first desktop coding agent with workspace tools, Git
 ## Recent public activity
 
 <!-- AUTO:ACTIVITY:START -->
-- **11 Nov 2026** — Pushed 0 commits to [AndrianAQZ/odd-jobs-club](https://github.com/AndrianAQZ/odd-jobs-club) on `main`.
+- **12 Nov 2026** — Updated public project [AndrianAQZ/odd-jobs-club](https://github.com/AndrianAQZ/odd-jobs-club).
+- **11 Sep 2026** — Updated public project [AndrianAQZ/tide-game-downloads](https://github.com/AndrianAQZ/tide-game-downloads).
+- **21 Jul 2026** — Updated public fork [AndrianAQZ/hermes-agent](https://github.com/AndrianAQZ/hermes-agent).
+- **22 Jun 2026** — Updated public fork [AndrianAQZ/codex-shim](https://github.com/AndrianAQZ/codex-shim).
+- **21 May 2026** — Updated public project [AndrianAQZ/OpenCodex](https://github.com/AndrianAQZ/OpenCodex).
 <!-- AUTO:ACTIVITY:END -->
 
 <details>
@@ -68,5 +72,5 @@ The generated README is committed when its public content changes. A low-noise m
 ---
 
 <sub><!-- AUTO:STATUS:START -->
-Latest included public activity: 11 Nov 2026 UTC. Automation checked: Dec 2026 UTC. A low-noise monthly heartbeat keeps scheduled refreshes active.
+Latest included public activity: 12 Nov 2026 UTC. Automation checked: Dec 2026 UTC. A low-noise monthly heartbeat keeps scheduled refreshes active.
 <!-- AUTO:STATUS:END --></sub>
